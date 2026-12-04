@@ -115,7 +115,7 @@
     banner_live: "Lancements équitables sur {n} : même prix pour tous, 100 % remboursé si la réserve ne se remplit pas. Toutes les monnaies sont cotées en {s}.",
     banner_off: "Sectora Launch ouvre très bientôt sur {n} : même prix pour tous et 100 % remboursé si la réserve ne se remplit pas.",
     sectora_soon_t: "Bientôt sur SectoraEVM", sectora_soon_p: "Sectora Launch sera disponible sur SectoraEVM vers le 22 mars 2027, avec le mainnet. D’ici là, il fonctionne avec de vraies monnaies sur Ethereum, cotées en SECT.",
-    sectora_note: "Mainnet env. {d}", sectora_menu: "Bientôt · mainnet env. {d}",
+    sectora_pq_k: "Sécurité post-quantique", sectora_pq: "Tous les jetons lancés sur SectoraEVM, ainsi que tous ceux qui migrent vers notre réseau, seront protégés par la sécurité post-quantique de Sectora Shield.", sectora_note: "Mainnet env. {d}", sectora_menu: "Bientôt · mainnet env. {d}",
     w_connect: "Connecter le wallet", w_choose: "Choisissez votre wallet", w_none_t: "Aucun wallet dans ce navigateur", w_none_p: "Ouvrez cette page dans le navigateur de votre wallet ou installez une extension de wallet.",
     w_disconnect: "Déconnecter", w_wrong: "Passer sur {n}", w_addr: "Wallet", net: "Réseau", net_t: "Choisissez le réseau", net_live: "Actif", net_soon: "Bientôt", block: "Bloc", usd: "≈ {u}",
     ex_t: "Explorer les monnaies", ex_sub: "{n} monnaies sur {c}", ex_loading: "Chargement des monnaies de {c}…", ex_err: "Impossible de joindre {c}. Nouvel essai…",

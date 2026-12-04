@@ -115,7 +115,7 @@
     banner_live: "Faire Launches auf {n}: ein Preis für alle, 100 % zurück, wenn sich eine Reserve nicht füllt. Jeder Coin ist in {s} bepreist.",
     banner_off: "Sectora Launch startet in Kürze auf {n}: ein Preis für alle und 100 % zurück, wenn sich eine Reserve nicht füllt.",
     sectora_soon_t: "Bald auf SectoraEVM", sectora_soon_p: "Sectora Launch ist voraussichtlich ab dem 22. März 2027 mit dem Mainnet auf SectoraEVM verfügbar. Bis dahin läuft es mit echten Coins auf Ethereum, bepreist in SECT.",
-    sectora_note: "Mainnet ca. {d}", sectora_menu: "Bald · Mainnet ca. {d}",
+    sectora_pq_k: "Post-Quanten-Sicherheit", sectora_pq: "Jeder Coin, der auf SectoraEVM gelauncht wird, und jeder Coin, der in unser Netzwerk migriert, wird durch die Post-Quanten-Sicherheit von Sectora Shield geschützt.", sectora_note: "Mainnet ca. {d}", sectora_menu: "Bald · Mainnet ca. {d}",
     w_connect: "Wallet verbinden", w_choose: "Wähle deine Wallet", w_none_t: "Keine Wallet in diesem Browser", w_none_p: "Öffne diese Seite im Browser deiner Wallet oder installiere eine Wallet-Erweiterung.",
     w_disconnect: "Trennen", w_wrong: "Zu {n} wechseln", w_addr: "Wallet", net: "Netzwerk", net_t: "Netzwerk wählen", net_live: "Live", net_soon: "Bald", block: "Block", usd: "≈ {u}",
     ex_t: "Coins entdecken", ex_sub: "{n} Coins auf {c}", ex_loading: "Lade Coins von {c}…", ex_err: "{c} ist nicht erreichbar. Neuer Versuch…",
