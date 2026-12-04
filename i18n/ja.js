@@ -115,7 +115,7 @@
     banner_live: "{n} のフェアローンチ：全員が同じ価格、リザーブが埋まらなければ 100 % 返金。すべてのコインは {s} 建てです。",
     banner_off: "Sectora Launch はまもなく {n} で開始：全員が同じ価格、リザーブが埋まらなければ 100 % 返金。",
     sectora_soon_t: "SectoraEVM に登場予定", sectora_soon_p: "Sectora Launch は 2027 年 3 月 22 日ごろ、メインネットとともに SectoraEVM で利用可能になります。それまでは Ethereum 上で SECT 建ての本物のコインで稼働します。",
-    sectora_pq_k: "ポスト量子セキュリティ", sectora_pq: "SectoraEVM で発行されるすべてのコイン、そして私たちのネットワークに移行するすべてのコインは、Sectora Shield のポスト量子セキュリティで保護されます。", sectora_note: "メインネット 約 {d}", sectora_menu: "近日公開 · メインネット 約 {d}",
+    sectora_pq_l: "SectoraEVM 上のすべてのコインを守る保護", sectora_pq_r: "能動的な対応", sectora_pq_t1: "量子耐性のある通信チャネル", sectora_pq_t2: "偽造できない署名", sectora_pq_t3: "長期間有効なカストディ記録", sectora_pq_n4: "インテグリティ台帳", sectora_pq_t4: "継続的な再検証", sectora_pq_n5: "オンチェーン監視", sectora_pq_t5: "異常な流出を一時停止", sectora_pq_n6: "署名の前に検証", sectora_pq_t6: "ブラインド署名はしない", sectora_pq_d1: "検知", sectora_pq_d2: "封じ込め", sectora_pq_d3: "ブロック", sectora_pq_d4: "再検証", sectora_pq_k: "ポスト量子セキュリティ", sectora_pq: "SectoraEVM で発行されるすべてのコイン、そして私たちのネットワークに移行するすべてのコインは、Sectora Shield のポスト量子セキュリティで保護されます。", sectora_note: "メインネット 約 {d}", sectora_menu: "近日公開 · メインネット 約 {d}",
     w_connect: "ウォレットを接続", w_choose: "ウォレットを選択", w_none_t: "このブラウザーにウォレットがありません", w_none_p: "ウォレットのブラウザーでこのページを開くか、ウォレット拡張機能をインストールしてください。",
     w_disconnect: "切断", w_wrong: "{n} に切り替え", w_addr: "ウォレット", net: "ネットワーク", net_t: "ネットワークを選択", net_live: "稼働中", net_soon: "近日公開", block: "ブロック", usd: "≈ {u}",
     ex_t: "コインを探す", ex_sub: "{c} に {n} 件のコイン", ex_loading: "{c} からコインを読み込み中…", ex_err: "{c} に接続できません。再試行中…",

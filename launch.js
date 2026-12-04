@@ -371,7 +371,7 @@
   function loadLang(l, done) {
     if (T[l] || xdict(l, "core")) { done(); return; }
     var s = document.createElement("script");
-    s.src = "i18n/" + l + ".js?v=20261204q";
+    s.src = "i18n/" + l + ".js?v=20261204r";
     s.onload = s.onerror = function () { done(); };
     document.head.appendChild(s);
   }

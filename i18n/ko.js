@@ -115,7 +115,7 @@
     banner_live: "{n}의 공정 출시: 모두 같은 가격, 리저브가 차지 않으면 100 % 환불. 모든 코인은 {s} 기준입니다.",
     banner_off: "Sectora Launch가 곧 {n}에서 시작됩니다: 모두 같은 가격, 리저브가 차지 않으면 100 % 환불.",
     sectora_soon_t: "곧 SectoraEVM에서", sectora_soon_p: "Sectora Launch는 2027년 3월 22일경 메인넷과 함께 SectoraEVM에서 이용할 수 있습니다. 그때까지는 Ethereum에서 SECT 기준의 실제 코인으로 운영됩니다.",
-    sectora_pq_k: "포스트 양자 보안", sectora_pq: "SectoraEVM에서 출시되는 모든 코인과 우리 네트워크로 이전하는 모든 코인은 Sectora Shield의 포스트 양자 보안으로 보호됩니다.", sectora_note: "메인넷 약 {d}", sectora_menu: "곧 출시 · 메인넷 약 {d}",
+    sectora_pq_l: "SectoraEVM의 모든 코인을 위한 보호 장치", sectora_pq_r: "능동적 대응", sectora_pq_t1: "양자 내성 채널", sectora_pq_t2: "위조할 수 없는 서명", sectora_pq_t3: "오래 유지되는 수탁 기록", sectora_pq_n4: "무결성 원장", sectora_pq_t4: "지속적인 재검증", sectora_pq_n5: "온체인 모니터링", sectora_pq_t5: "비정상 유출 일시 중지", sectora_pq_n6: "서명 전에 검증", sectora_pq_t6: "맹목적 서명 금지", sectora_pq_d1: "탐지", sectora_pq_d2: "격리", sectora_pq_d3: "차단", sectora_pq_d4: "재검증", sectora_pq_k: "포스트 양자 보안", sectora_pq: "SectoraEVM에서 출시되는 모든 코인과 우리 네트워크로 이전하는 모든 코인은 Sectora Shield의 포스트 양자 보안으로 보호됩니다.", sectora_note: "메인넷 약 {d}", sectora_menu: "곧 출시 · 메인넷 약 {d}",
     w_connect: "지갑 연결", w_choose: "지갑을 선택하세요", w_none_t: "이 브라우저에 지갑이 없습니다", w_none_p: "지갑 앱의 브라우저에서 이 페이지를 열거나 지갑 확장 프로그램을 설치하세요.",
     w_disconnect: "연결 해제", w_wrong: "{n}(으)로 전환", w_addr: "지갑", net: "네트워크", net_t: "네트워크 선택", net_live: "운영 중", net_soon: "준비 중", block: "블록", usd: "≈ {u}",
     ex_t: "코인 탐색", ex_sub: "{c}의 코인 {n}개", ex_loading: "{c}에서 코인을 불러오는 중…", ex_err: "{c}에 연결할 수 없습니다. 다시 시도하는 중…",

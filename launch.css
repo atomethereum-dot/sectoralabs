@@ -809,10 +809,20 @@ html.sl-lb-open, html.sl-lb-open body { overflow: hidden; }
 .sl-soon h3 { font-weight: 300; font-size: clamp(22px, 2.2vw, 30px); margin: 12px 0 8px; letter-spacing: -0.02em; }
 .sl-soon p { color: var(--ink2); line-height: 1.7; margin: 0; max-width: 780px; }
 /* SectoraEVM: monedas lanzadas o migradas con seguridad poscuántica */
-.sl-soon-pq { margin-top: 16px; padding: 14px 16px; border-left: 3px solid var(--key); background: rgba(21, 105, 255, .06); max-width: 780px; }
+.sl-soon-pq { margin-top: 16px; padding: 14px 16px; border-left: 3px solid var(--key); background: rgba(21, 105, 255, .06); max-width: 980px; }
 .sl-soon-pq-k { display: flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--key); }
 .sl-soon-pq-k i { width: 6px; height: 6px; border-radius: 50%; background: var(--key); box-shadow: 0 0 8px rgba(21, 105, 255, .7); }
 .sl-soon .sl-soon-pq p { margin: 6px 0 0; color: var(--ink); line-height: 1.6; }
+.sl-soon-pq-l { display: block; margin-top: 12px; font-family: var(--mono); font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--ink2); }
+.sl-soon-pq-g { list-style: none; margin: 8px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+@media (max-width: 1100px) { .sl-soon-pq-g { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 620px) { .sl-soon-pq-g { grid-template-columns: minmax(0, 1fr); } }
+.sl-soon-pq-g li { display: flex; flex-direction: column; gap: 3px; padding: 10px 12px; background: var(--surf); border: 1px solid var(--hair); border-left: 2px solid var(--key); min-width: 0; }
+.sl-soon-pq-g li span { font-family: var(--mono); font-size: 9.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--key); }
+.sl-soon-pq-g li b { font-weight: 500; font-size: 13.5px; color: var(--ink); line-height: 1.35; }
+.sl-soon-pq-r { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin: 10px 0 0 !important; font-family: var(--mono); font-size: 11px; color: var(--key) !important; }
+.sl-soon-pq-r b { font-weight: 500; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--ink2); margin-right: 4px; }
+.sl-soon-pq-r i { font-style: normal; color: var(--ink2); opacity: .6; }
 .sl-soon-pq-a { display: inline-block; margin-top: 8px; font-size: 13.5px; color: var(--key); text-decoration: none; border-bottom: 1px solid currentColor; }
 .sl-soon-pq-a:hover { opacity: .8; }
 .sl-wlist { display: grid; gap: 8px; margin: 16px 0 6px; text-align: left; }

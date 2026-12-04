@@ -115,7 +115,7 @@
     banner_live: "{n} 上的公平发行：所有人同一价格，储备未满则 100 % 退款。所有代币均以 {s} 计价。",
     banner_off: "Sectora Launch 即将在 {n} 上线：所有人同一价格，储备未满 100 % 退款。",
     sectora_soon_t: "即将登陆 SectoraEVM", sectora_soon_p: "Sectora Launch 预计于 2027 年 3 月 22 日随主网登陆 SectoraEVM。在此之前，它在 Ethereum 上运行真实代币，以 SECT 计价。",
-    sectora_pq_k: "后量子安全", sectora_pq: "所有在 SectoraEVM 上发行的代币，以及所有迁移到我们网络的代币，都将受到 Sectora Shield 后量子安全的保护。", sectora_note: "主网约 {d}", sectora_menu: "即将推出 · 主网约 {d}",
+    sectora_pq_l: "SectoraEVM 上每个代币的防护", sectora_pq_r: "主动响应", sectora_pq_t1: "抗量子通道", sectora_pq_t2: "无法伪造的签名", sectora_pq_t3: "经久耐用的托管记录", sectora_pq_n4: "完整性账本", sectora_pq_t4: "持续复核", sectora_pq_n5: "链上监控", sectora_pq_t5: "异常流出即刻暂停", sectora_pq_n6: "先验证，再签名", sectora_pq_t6: "拒绝盲签", sectora_pq_d1: "检测", sectora_pq_d2: "遏制", sectora_pq_d3: "拦截", sectora_pq_d4: "复核", sectora_pq_k: "后量子安全", sectora_pq: "所有在 SectoraEVM 上发行的代币，以及所有迁移到我们网络的代币，都将受到 Sectora Shield 后量子安全的保护。", sectora_note: "主网约 {d}", sectora_menu: "即将推出 · 主网约 {d}",
     w_connect: "连接钱包", w_choose: "选择你的钱包", w_none_t: "此浏览器中没有钱包", w_none_p: "请在钱包内置浏览器中打开此页面，或安装钱包扩展。",
     w_disconnect: "断开连接", w_wrong: "切换到 {n}", w_addr: "钱包", net: "网络", net_t: "选择网络", net_live: "已上线", net_soon: "即将上线", block: "区块", usd: "≈ {u}",
     ex_t: "探索代币", ex_sub: "{c} 上有 {n} 个代币", ex_loading: "正在从 {c} 加载代币…", ex_err: "无法连接 {c}，正在重试…",
